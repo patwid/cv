@@ -1,0 +1,11 @@
+# Misc
+.direnv/
+
+# Claude Code
+.claude/settings.local.json
+
+# Nix
+result
+
+# Typst
+cv/*.pdf
