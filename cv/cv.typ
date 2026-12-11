@@ -14,8 +14,9 @@
 #let name = "Jane Doe"
 #let headline = "Senior Software Engineer"
 // Swiss CVs usually carry a professional portrait, top right.
-// Put the file next to this one and set e.g. `image("photo.jpg")`.
-#let photo = none
+// photo.svg is a placeholder: put a real photo (3:4) next to this file and
+// point to it instead, e.g. `image("photo.jpg")`, or set `none` to drop it.
+#let photo = image("photo.svg", width: 100%, height: 100%, fit: "cover")
 
 #let accent = rgb("#2f5d8a")
 #let muted = luma(100)
